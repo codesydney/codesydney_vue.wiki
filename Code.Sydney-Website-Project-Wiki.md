@@ -3,4 +3,5 @@
 
 ## B. Useful Links  
 [Vue FontAwesome](https://www.google.com/url?sa=t&source=web&rct=j&url=https://github.com/FortAwesome/vue-fontawesome&ved=2ahUKEwipsYXL5NbqAhUUzDgGHaxqAdAQFjAAegQIARAB&usg=AOvVaw2iZoDkAIOksgPymXwqGGun)
+<br/>
 [Icones](https://icones.netlify.app/)
